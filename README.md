@@ -88,10 +88,6 @@ STATUS     Learning · Building · Exploring
 <img width="400" src="https://leetcard.jacoblin.cool/ashrithaa-js?theme=dark&font=Oxygen" alt="LeetCode statistics" />
 
 <br/><br/>
-
-
-<img src="https://github.com/ashrithaa-js/ashrithaa-js/blob/output/github-snake-dark.svg" alt="Contribution snake" />
-<br/><br/>
 <img src="https://komarev.com/ghpvc/?username=ashrithaa-js" alt="Profile views" />
 
 </div>
