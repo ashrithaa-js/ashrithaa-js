@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="880" viewBox="0 0 840 880" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<rect width="840" height="880" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="46" fill="#7d8590" font-size="18">ashrithaa@github: ~$ ./stats.sh</text>
+<text x="420" y="420" text-anchor="middle" fill="#c9d1d9" font-size="22">GitHub stats loading...</text>
+<text x="420" y="458" text-anchor="middle" fill="#7d8590" font-size="16">The daily workflow will populate this panel.</text>
+</svg>
