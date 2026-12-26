@@ -1,9 +1,9 @@
 <div align="center">
 
-<h1>Ashrithaa J S</h1>
-<p><strong>M.Sc. Software Systems · PSG College of Technology</strong></p>
-<p>BS Data Science · IIT Madras</p>
-<p>Exploring Web Development and Cloud Computing.</p>
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=22&duration=2500&pause=1200&color=00D721&center=true&vCenter=true&width=1200&height=40&lines=Hey+There!+I+am+Ashrithaa+J+S+👋;M.Sc.+Software+Systems+%40PSG+College+of+Technology+🎓;BS+Data+Science+%40IIT+Madras+📚;Exploring+Web+Development+%26+Cloud+Computing+☁️" />
+  <br/>
+</h1>
 
 <h3><code>ashrithaa@github:~$ ./contributions.sh</code></h3>
 <img src="./contrib-heatmap.svg" width="860" alt="GitHub contribution activity" />
