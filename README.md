@@ -90,7 +90,7 @@ STATUS     Learning · Building · Exploring
 <br/><br/>
 
 <h3><code>ashrithaa@github:~$ ./trophies.sh</code></h3>
-<img width="860" src="./trophy.svg" alt="GitHub trophies" />
+<a href="https://github.com/ryo-ma/github-profile-trophy"><img width="860" src="./trophy.svg" alt="GitHub trophies" /></a>
 
 <br/><br/>
 <img src="https://github.com/ashrithaa-js/ashrithaa-js/blob/output/github-snake-dark.svg" alt="Contribution snake" />
