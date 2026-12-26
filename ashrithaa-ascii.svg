@@ -1,60 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="620" viewBox="0 0 840 620">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="554.4" viewBox="0 0 1000 554.4">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111722"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
-<rect width="840" height="620" rx="12" fill="url(#bg)"/><rect x=".5" y=".5" width="839" height="619" rx="12" fill="none" stroke="#30363d"/>
-<line x1="0" y1="34" x2="840" y2="34" stroke="#30363d"/>
-<circle cx="20" cy="17" r="5" fill="#ff5f56"/><circle cx="37" cy="17" r="5" fill="#ffbd2e"/><circle cx="54" cy="17" r="5" fill="#27c93f"/>
-<text x="420" y="21" fill="#9da7b3" font-family="SFMono-Regular,Consolas,monospace" font-size="12" text-anchor="middle">ashrithaa@github:~$ ./portrait.sh --placeholder</text>
-<text x="24" y="58" fill="#58a6ff" font-family="SFMono-Regular,Consolas,monospace" font-size="11">$ rendering portrait.txt</text>
-<text xml:space="preserve" x="24" y="82" fill="#8b949e" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">                         .-======================-.</text>
-<text xml:space="preserve" x="24" y="92.4" fill="#8b949e" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">                    .-=+*############################*+=-.</text>
-<text xml:space="preserve" x="24" y="102.8" fill="#8b949e" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">                 .-+########################################+-.</text>
-<text xml:space="preserve" x="24" y="113.2" fill="#8b949e" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">               .+#######**++==--::::::::::::--==++**#########+.</text>
-<text xml:space="preserve" x="24" y="123.6" fill="#8b949e" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">             .+####*+=-:.                              .:-=+*####+.</text>
-<text xml:space="preserve" x="24" y="134" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">           .+##*=-.             .-+*####*+-.                 .-=*##+.</text>
-<text xml:space="preserve" x="24" y="144.4" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">          +##+:              .-*############*-.                  :+##+</text>
-<text xml:space="preserve" x="24" y="154.8" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">        .+##+.             .+##################+.                  .+##+.</text>
-<text xml:space="preserve" x="24" y="165.2" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">       .+##:              +######################+                   :##+.</text>
-<text xml:space="preserve" x="24" y="175.60000000000002" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">      .+##:              *########################*                   :##+.</text>
-<text xml:space="preserve" x="24" y="186" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">      +##.              *##########**++**##########*                   .##+</text>
-<text xml:space="preserve" x="24" y="196.4" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">     :##:              +########*-.      .-*########+                   :##:</text>
-<text xml:space="preserve" x="24" y="206.8" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">     +##.             .########:            :########.                   .##+</text>
-<text xml:space="preserve" x="24" y="217.20000000000002" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">    :##:              *######*.              .*######*                   :##:</text>
-<text xml:space="preserve" x="24" y="227.6" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">    +##.             :######+                  +######:                   .##+</text>
-<text xml:space="preserve" x="24" y="238" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">   :##:              *#####*                    *#####*                    :##:</text>
-<text xml:space="preserve" x="24" y="248.4" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">   +##.             :#####*                      *#####*                    .##+</text>
-<text xml:space="preserve" x="24" y="258.8" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">  :##:              *#####.       .------.       .#####*                    :##:</text>
-<text xml:space="preserve" x="24" y="269.20000000000005" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">  +##.             :#####.       /  _  _  \       .#####.                    .##+</text>
-<text xml:space="preserve" x="24" y="279.6" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7"> :##:              *####*       |  (o)(o)  |       *####*                     :##:</text>
-<text xml:space="preserve" x="24" y="290" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7"> +##.             :####*        |    __    |        *####:                     .##+</text>
-<text xml:space="preserve" x="24" y="300.4" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">:##:              *####.         \  '--'  /         .####*                     :##:</text>
-<text xml:space="preserve" x="24" y="310.8" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">+##.             :####*           '----'           *####:                      .##+</text>
-<text xml:space="preserve" x="24" y="321.20000000000005" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##:              *####.        .-========-.        .####*                      :##</text>
-<text xml:space="preserve" x="24" y="331.6" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##.             :####*       .'  .----.  '.       *####:                       .##</text>
-<text xml:space="preserve" x="24" y="342" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##:             *####.      /   /      \   \      .####*                       :##</text>
-<text xml:space="preserve" x="24" y="352.40000000000003" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##.            :####*      |   |  .--.  |   |      *####:                       .##</text>
-<text xml:space="preserve" x="24" y="362.8" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##:            *####.      |   |  '--'  |   |      .####*                       :##</text>
-<text xml:space="preserve" x="24" y="373.2" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##.           :####*       |   |        |   |       *####:                       .##</text>
-<text xml:space="preserve" x="24" y="383.6" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##:           *####.        \   \______/   /        .####*                       :##</text>
-<text xml:space="preserve" x="24" y="394" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##.          :####*          '.          .'          *####:                       .##</text>
-<text xml:space="preserve" x="24" y="404.40000000000003" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##:          *####.            '-.____.-'            .####*                       :##</text>
-<text xml:space="preserve" x="24" y="414.8" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##.         :####*                 ||                 *####:                       .##</text>
-<text xml:space="preserve" x="24" y="425.2" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##:         *####.                 ||                 .####*                       :##</text>
-<text xml:space="preserve" x="24" y="435.6" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##.        :####*             .----||----.             *####:                       .##</text>
-<text xml:space="preserve" x="24" y="446" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##:        *####.          .-'     ||     '-.          .####*                       :##</text>
-<text xml:space="preserve" x="24" y="456.40000000000003" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##.       :####*         .'        ||        '.         *####:                       .##</text>
-<text xml:space="preserve" x="24" y="466.8" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##:       *####.       .'          ||          '.       .####*                       :##</text>
-<text xml:space="preserve" x="24" y="477.2" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##.      :####*      .'            ||            '.      *####:                       .##</text>
-<text xml:space="preserve" x="24" y="487.6" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##:      *####.    .'              ||              '.    .####*                       :##</text>
-<text xml:space="preserve" x="24" y="498" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##.     :####*   .'                ||                '.   *####:                       .##</text>
-<text xml:space="preserve" x="24" y="508.40000000000003" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##:     *####. .'                  ||                  '. .####*                       :##</text>
-<text xml:space="preserve" x="24" y="518.8" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##.    :####*/                     ||                     \*####:                      .##</text>
-<text xml:space="preserve" x="24" y="529.2" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##:   .+####/                      ||                      \####+.                     :##</text>
-<text xml:space="preserve" x="24" y="539.6" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##.  .+####/                       ||                       \####+.                    .##</text>
-<text xml:space="preserve" x="24" y="550" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##: .+####/                        ||                        \####+.                   :##</text>
-<text xml:space="preserve" x="24" y="560.4000000000001" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##.+####/                    _____/  \_____                    \####+.                 .##</text>
-<text xml:space="preserve" x="24" y="570.8" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">######/                 _.-'              '-._                 \######</text>
-<text xml:space="preserve" x="24" y="581.2" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">####/              _.-'                        '-._              \####</text>
-<text xml:space="preserve" x="24" y="591.6" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7">##/_____________.-'________________________________'-._____________\##</text>
-<text xml:space="preserve" x="24" y="602" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="8.7"> </text>
-<text x="24" y="594" fill="#3fb950" font-family="SFMono-Regular,Consolas,monospace" font-size="11">[ok] placeholder portrait loaded</text>
+<rect width="1000" height="554.4" rx="12" fill="url(#bg)"/>
+<rect x=".5" y=".5" width="999" height="553.4" rx="12" fill="none" stroke="#30363d"/>
+<line x1="0" y1="38" x2="1000" y2="38" stroke="#30363d"/>
+<circle cx="20" cy="19" r="5" fill="#ff5f56"/><circle cx="37" cy="19" r="5" fill="#ffbd2e"/><circle cx="54" cy="19" r="5" fill="#27c93f"/>
+<text x="500" y="23" fill="#9da7b3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" text-anchor="middle">ashrithaa@github:~$ cat portrait.txt</text>
+<text xml:space="preserve" x="500" y="55" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">                                     .,;;;;;;;,.</text>
+<text xml:space="preserve" x="500" y="68.2" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">                                  ,;;;;;;;,/;;;;</text>
+<text xml:space="preserve" x="500" y="81.4" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">                  .,aa@@@@@@@@@@@@a;;;;;/;;;,//;;;</text>
+<text xml:space="preserve" x="500" y="94.6" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">         ..,,,.,aa@@@@@@@@@@@@@@@@@@@a;//;;;,//;;;</text>
+<text xml:space="preserve" x="500" y="107.8" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">      ,;;;;;;;O@@@@@OO@@@@@@@@@@@@@@OOO@@@a,/;;;;'</text>
+<text xml:space="preserve" x="500" y="121" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">    .;;//,;;;O@@@@OOO@@@@@@@@@@OOO@@@@OOO@@@@@a'</text>
+<text xml:space="preserve" x="500" y="134.2" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">   .;;/,;;/;OO@@OO@@@@@@@@@@@@@@@@@@@@@@@OOO@@@@.</text>
+<text xml:space="preserve" x="500" y="147.39999999999998" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">   ;;;/,;;//OO@@@@@@@OOO@@@@@@@@@@@OOO@@@@@@@@@@@.</text>
+<text xml:space="preserve" x="500" y="160.6" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">   `;;//,;,OOO@@@@@@@@@OO@@@@@@@@@OO@@@@@@@@@@@@@@.</text>
+<text xml:space="preserve" x="500" y="173.8" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle"> ;.  ``````OOO@@@@@;;;;;;OO@@@@@OO;;;;;;@@@@@@O@@@@.</text>
+<text xml:space="preserve" x="500" y="187" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">.;;,       OOO@@@O;;' ~`;@@OOOOO@@;' ~`;O@@@@@OO@@@</text>
+<text xml:space="preserve" x="500" y="200.2" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">;;;;;    ,  OOO@@O;;;,.,;O@@@@@@@@@O;,.,;;;O@@@@OO@@@,</text>
+<text xml:space="preserve" x="500" y="213.39999999999998" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">`;;'   ,;; OOO@@OO;;;;OOO(???????)OOO;;;;OO@@@@OO@@@%,</text>
+<text xml:space="preserve" x="500" y="226.6" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">  `\   ;;; `OOO@@@@@OOOO@@\?????/@@OOOO@@@@@@@O@@@@%O@a</text>
+<text xml:space="preserve" x="500" y="239.79999999999998" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">     \,`;'  `OOO@@@@OOO@@@@@@;@@@@@@OOO@@@@@@@@@@@%O@@@,</text>
+<text xml:space="preserve" x="500" y="253" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">     .,\      `OO@@@@OO"@@@@@;@@@@@"OO@@@@@@@@@@%oO@@@O@;</text>
+<text xml:space="preserve" x="500" y="266.2" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">   ,;;;; \   .::::OO@@OOOaaa@@@aaaOOO@@@@@@@',;OO@@OOO@@;,</text>
+<text xml:space="preserve" x="500" y="279.4" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">  .;;''    \:::.OOaa`@@@OO@@@@@@@OO@@@'::aOO.:;;OO@@@OO;::.</text>
+<text xml:space="preserve" x="500" y="292.6" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">  '       .::\.OO@@@@O@::;;;;;;;;;;;;::O@O@OO.::::::::://::</text>
+<text xml:space="preserve" x="500" y="305.79999999999995" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">         .:::.O\@@@@@@@@O@O::;;;::O@OO@O@@@@OO.:;;;;;;;;//:,</text>
+<text xml:space="preserve" x="500" y="319" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">        .:/;:.OO@\@@@@@@@@@OO@OO@OO@@@@@@@@@OO.:;;;;;;;;;//:</text>
+<text xml:space="preserve" x="500" y="332.2" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">       .://;;.OO@@@\@@@@@@@@@@O@@@@@@@@@@@@@@OO.:;;;;;;;;//:.</text>
+<text xml:space="preserve" x="500" y="345.4" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">       ;//;;;;.O'//;;;;;;\@@@@@@@@@@@@@@@@@@@OO.:;;;;;;;;//:..</text>
+<text xml:space="preserve" x="500" y="358.59999999999997" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">      ;//:;;;;:.//;;;;;;;;;@@@@@@@@@@@@@@@@@@OO.:;;;;;;;;;//..</text>
+<text xml:space="preserve" x="500" y="371.79999999999995" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">      ;;//:;;;:://;;;;;;;;;@@@@@@@@@@@@@@@@@OO.:/;;;;;;;;;//..</text>
+<text xml:space="preserve" x="500" y="385" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">      `;;;;;:::::::ooOOOoo@\@@@@@@@@@@@@@OOO.;;//;;;;;;;;;//.o,</text>
+<text xml:space="preserve" x="500" y="398.2" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">      .;,,,.OOOOO@@@@@@@@@@@@\@@@@@@@@OOO.;;;//;;;;;;;;;;//;.OO,</text>
+<text xml:space="preserve" x="500" y="411.4" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">     //;;.oO@@@@@@@@@@@@@@@@@@@\OOO.;;;;;;;;;;;;;;;;;;;;//;.oO@O,</text>
+<text xml:space="preserve" x="500" y="424.59999999999997" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">    //;;;;O@@@@@@@@@@@@@@@OOO=;;;;//;;;;;;;;;;;;;;;;;;;//;.oO@@Oo</text>
+<text xml:space="preserve" x="500" y="437.79999999999995" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">    //::;;O@@@@@@@@@@OOOOO=;;;;;;;//;;;;;;;;;;;;;;;////;.oO@@@@OO</text>
+<text xml:space="preserve" x="500" y="451" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">.n.n.n.n`;O@@@@@@@@@OOOOO=;;;;;;;;;;///;;;;////////';oO@@@@@@@@OO</text>
+<text xml:space="preserve" x="500" y="464.2" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">.%%%%%%%%%,;;@@@@@@@@@=;;;;=;;;;///////////////':::::::::.a@@@@@@@</text>
+<text xml:space="preserve" x="500" y="477.4" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">/%%%%%%%%%%.;;;;""""=:://:::::::::::::::::\::::::::::::://:.@@@@@'</text>
+<text xml:space="preserve" x="500" y="490.59999999999997" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">/%%%%%%%%%//.;'     =:://:::::::::::::::::::\::::::::::://:.@@@@'</text>
+<text xml:space="preserve" x="500" y="503.79999999999995" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle"> /%%%%%%%%//'        =:://::::::::;:::::::::::\:::::::://:.@@@'</text>
+<text xml:space="preserve" x="500" y="517" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle"> /%%%%%%/             =:://:::;;:::::::::::::::\::::::::'</text>
+<text xml:space="preserve" x="500" y="530.2" fill="#c9d1d9" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="10.2" text-anchor="middle">   ''''                 ''''''   ''''''''''''''''\''''</text>
 </svg>
