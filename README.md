@@ -90,7 +90,7 @@ STATUS     Learning · Building · Exploring
 <br/><br/>
 
 <h3><code>ashrithaa@github:~$ ./trophies.sh</code></h3>
-<img width="860" src="https://github-profile-trophy-fork-two.vercel.app/?username=ashrithaa-js&theme=juicyfresh&no-frame=true&no-bg=false&margin-w=2" alt="GitHub trophies" />
+<img width="860" src="./trophy.svg" alt="GitHub trophies" />
 
 <br/><br/>
 <img src="https://github.com/ashrithaa-js/ashrithaa-js/blob/output/github-snake-dark.svg" alt="Contribution snake" />
