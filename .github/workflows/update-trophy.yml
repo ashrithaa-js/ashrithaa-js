@@ -15,12 +15,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate trophy SVG
+      - name: Generate trophy
         uses: ryo-ma/github-profile-trophy@master
         with:
           username: ashrithaa-js
           output_path: trophy.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.TROPHY_TOKEN }}
           theme: juicyfresh
 
       - name: Commit updated trophy
