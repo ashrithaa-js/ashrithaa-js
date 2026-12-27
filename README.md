@@ -31,6 +31,7 @@ COLLEGE    PSG College of Technology
 <br/><br/>
 
 <h3><code>ashrithaa@github:~$ cat toolbox.txt</code></h3>
+<br/>
 <p><strong>Languages</strong></p>
 <img src="https://img.shields.io/badge/C-1E88E5?style=for-the-badge" alt="C" />
 <img src="https://img.shields.io/badge/MATLAB-F9A825?style=for-the-badge" alt="MATLAB" />
@@ -40,7 +41,7 @@ COLLEGE    PSG College of Technology
 <img src="./badges/oracle-sql.svg" alt="Oracle SQL" />
 <img src="https://img.shields.io/badge/Linux-4EAA25?style=for-the-badge" alt="Linux" />
 <img src="https://img.shields.io/badge/Java-FF0000?style=for-the-badge" alt="Java" />
-<p></p>
+<br/>
 <p><strong>Web & Databases</strong></p>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
