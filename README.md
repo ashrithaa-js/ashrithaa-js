@@ -17,14 +17,8 @@
 <td width="50%" valign="middle">
 <pre>
 USER       Ashrithaa J S
-FIELD      Software Systems
+COURSE     M.Sc. Software Systems
 COLLEGE    PSG College of Technology
-STUDY      BS Data Science · IIT Madras
-
-FOCUS      Web Development
-INTEREST   Cloud Computing
-
-STATUS     Learning · Building · Exploring
 </pre>
 </td>
 </tr>
