@@ -27,21 +27,21 @@ COLLEGE    PSG College of Technology
 <br/>
 
 <h3><code>ashrithaa@github:~$ ./links.sh</code></h3>
-<a href="https://ashrithaajs.vercel.app"><img src="https://img.shields.io/static/v1?label=PORTFOLIO&message=ashrithaajs.vercel.app&color=397B83&style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/ashrithaa-js"><img src="https://img.shields.io/static/v1?label=GITHUB&message=ashrithaa-js&color=343B46&style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://ashrithaajs.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ashrithaajs.vercel.app-397B83?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/ashrithaa-js"><img src="https://img.shields.io/badge/GitHub-ashrithaa--js-343B46?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br/><br/>
 
 <h3><code>ashrithaa@github:~$ cat toolbox.txt</code></h3>
 <p><strong>Languages</strong></p>
-<img src="https://img.shields.io/static/v1?label=LANGUAGE&message=C&color=1E88E5&style=for-the-badge" alt="C" />
-<img src="https://img.shields.io/static/v1?label=LANGUAGE&message=MATLAB&color=F9A825&style=for-the-badge" alt="MATLAB" />
-<img src="https://img.shields.io/static/v1?label=LANGUAGE&message=C%2B%2B&color=1565C0&style=for-the-badge" alt="C++" />
-<img src="https://img.shields.io/static/v1?label=LANGUAGE&message=Python&color=FCDC35&style=for-the-badge" alt="Python" />
-<img src="https://img.shields.io/static/v1?label=LANGUAGE&message=Assembly&color=3E2723&style=for-the-badge" alt="Assembly" />
-<img src="https://img.shields.io/static/v1?label=LANGUAGE&message=Oracle%20SQL&color=C62828&style=for-the-badge" alt="Oracle SQL" />
-<img src="https://img.shields.io/static/v1?label=LANGUAGE&message=Linux&color=4EAA25&style=for-the-badge" alt="Linux" />
-<img src="https://img.shields.io/static/v1?label=LANGUAGE&message=Java&color=FF0000&style=for-the-badge" alt="Java" />
+<img src="https://img.shields.io/badge/C-1E88E5?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+<img src="https://img.shields.io/badge/MATLAB-F9A825?style=for-the-badge&logo=matlab&logoColor=black" alt="MATLAB" />
+<img src="https://img.shields.io/badge/C%2B%2B-1565C0?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/Python-FCDC35?style=for-the-badge&logo=python&logoColor=blue" alt="Python" />
+<img src="https://img.shields.io/badge/Assembly-3E2723?style=for-the-badge" alt="Assembly" />
+<img src="https://img.shields.io/badge/Oracle_SQL-C62828?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQL" />
+<img src="https://img.shields.io/badge/Linux-4EAA25?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+<img src="https://img.shields.io/badge/Java-FF0000?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
 
 <p><strong>Web & Databases</strong></p>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
@@ -58,14 +58,14 @@ COLLEGE    PSG College of Technology
 <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
 
 <p><strong>Tools & Platforms</strong></p>
-<img src="https://img.shields.io/static/v1?label=TOOL&message=PuTTY&color=455A64&style=for-the-badge" alt="PuTTY" />
-<img src="https://img.shields.io/static/v1?label=TOOL&message=MATLAB&color=1E88E5&style=for-the-badge" alt="MATLAB" />
-<img src="https://img.shields.io/static/v1?label=TOOL&message=Code%20Blocks&color=039BE5&style=for-the-badge" alt="Code Blocks" />
-<img src="https://img.shields.io/static/v1?label=TOOL&message=Anaconda&color=2E7D32&style=for-the-badge" alt="Anaconda" />
+<img src="https://img.shields.io/badge/PuTTY-455A64?style=for-the-badge&logo=putty&logoColor=white" alt="PuTTY" />
+<img src="https://img.shields.io/badge/MATLAB-1E88E5?style=for-the-badge&logo=matlab&logoColor=white" alt="MATLAB" />
+<img src="https://img.shields.io/badge/Code%20Blocks-039BE5?style=for-the-badge&logo=codeblocks&logoColor=white" alt="Code Blocks" />
+<img src="https://img.shields.io/badge/Anaconda-2E7D32?style=for-the-badge&logo=anaconda&logoColor=white" alt="Anaconda" />
 <img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-<img src="https://img.shields.io/static/v1?label=TOOL&message=SQL%20Developer&color=1B5E20&style=for-the-badge" alt="SQL Developer" />
-<img src="https://img.shields.io/static/v1?label=TOOL&message=emu8086&color=7CB342&style=for-the-badge" alt="emu8086" />
-<img src="https://img.shields.io/static/v1?label=TOOL&message=Keil%20uVision&color=37474F&style=for-the-badge" alt="Keil uVision" />
+<img src="https://img.shields.io/badge/SQL%20Developer-1B5E20?style=for-the-badge&logo=oracle&logoColor=white" alt="SQL Developer" />
+<img src="https://img.shields.io/badge/emu8086-7CB342?style=for-the-badge" alt="emu8086" />
+<img src="https://img.shields.io/badge/Keil_uVision-37474F?style=for-the-badge&logo=keil&logoColor=white" alt="Keil uVision" />
 <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
 <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
 <img src="https://img.shields.io/badge/Linux%20CLI-2C001E?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Linux CLI" />
@@ -73,8 +73,8 @@ COLLEGE    PSG College of Technology
 <br/><br/>
 
 <h3><code>ashrithaa@github:~$ neofetch</code></h3>
-<img src="https://img.shields.io/static/v1?label=DELL&message=Inspiron%205430&color=00529c&style=for-the-badge" alt="DELL Inspiron 5430" />
-<img src="https://img.shields.io/static/v1?label=INTEL&message=i7&color=0072CE&style=for-the-badge" alt="Intel i7" />
+<img src="https://img.shields.io/badge/DELL-inspiron_5430-00529c?style=for-the-badge&logo=dell&logoColor=white" alt="DELL Inspiron 5430" />
+<img src="https://img.shields.io/badge/Intel-i7-0072CE?style=for-the-badge&logo=intel&logoColor=white" alt="Intel i7" />
 
 <br/><br/>
 
