@@ -27,8 +27,8 @@ COLLEGE    PSG College of Technology
 <br/>
 
 <h3><code>ashrithaa@github:~$ ./links.sh</code></h3>
-<a href="https://ashrithaaajs.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ashrithaaajs.vercel.app-007ACC?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/ashrithaa-js"><img src="https://img.shields.io/badge/GitHub-ashrithaa--js-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://ashrithaajs.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ashrithaajs.vercel.app-397B83?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/ashrithaa-js"><img src="https://img.shields.io/badge/GitHub-ashrithaa--js-343B46?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br/><br/>
 
