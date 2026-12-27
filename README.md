@@ -27,21 +27,21 @@ COLLEGE    PSG College of Technology
 <br/>
 
 <h3><code>ashrithaa@github:~$ ./links.sh</code></h3>
-<a href="https://ashrithaajs.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Website-397B83?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/ashrithaa-js"><img src="https://img.shields.io/badge/GitHub-Profile-343B46?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://ashrithaajs.vercel.app"><img src="https://img.shields.io/badge/Portfolio-397B83?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://github.com/ashrithaa-js"><img src="https://img.shields.io/badge/GitHub-343B46?style=for-the-badge" alt="GitHub" /></a>
 
 <br/><br/>
 
 <h3><code>ashrithaa@github:~$ cat toolbox.txt</code></h3>
 <p><strong>Languages</strong></p>
-<img src="https://img.shields.io/badge/Language-C-1E88E5?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-<img src="https://img.shields.io/badge/Language-MATLAB-F9A825?style=for-the-badge&logo=matlab&logoColor=black" alt="MATLAB" />
-<img src="https://img.shields.io/badge/Language-C%2B%2B-1565C0?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/Language-Python-FCDC35?style=for-the-badge&logo=python&logoColor=blue" alt="Python" />
-<img src="https://img.shields.io/badge/Language-Assembly-3E2723?style=for-the-badge" alt="Assembly" />
-<img src="https://img.shields.io/badge/Language-Oracle_SQL-C62828?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQL" />
-<img src="https://img.shields.io/badge/Language-Linux-4EAA25?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-<img src="https://img.shields.io/badge/Language-Java-FF0000?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/C-1E88E5?style=for-the-badge" alt="C" />
+<img src="https://img.shields.io/badge/MATLAB-F9A825?style=for-the-badge" alt="MATLAB" />
+<img src="https://img.shields.io/badge/C%2B%2B-1565C0?style=for-the-badge" alt="C++" />
+<img src="https://img.shields.io/badge/Python-FCDC35?style=for-the-badge" alt="Python" />
+<img src="https://img.shields.io/badge/Assembly-3E2723?style=for-the-badge" alt="Assembly" />
+<img src="https://img.shields.io/badge/Oracle%20SQL-C62828?style=for-the-badge" alt="Oracle SQL" />
+<img src="https://img.shields.io/badge/Linux-4EAA25?style=for-the-badge" alt="Linux" />
+<img src="https://img.shields.io/badge/Java-FF0000?style=for-the-badge" alt="Java" />
 
 <p><strong>Web & Databases</strong></p>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
@@ -58,23 +58,23 @@ COLLEGE    PSG College of Technology
 <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
 
 <p><strong>Tools & Platforms</strong></p>
-<img src="https://img.shields.io/badge/Tool-PuTTY-455A64?style=for-the-badge" alt="PuTTY" />
-<img src="https://img.shields.io/badge/Tool-MATLAB-1E88E5?style=for-the-badge&logo=matlab&logoColor=white" alt="MATLAB" />
-<img src="https://img.shields.io/badge/Tool-Code%20Blocks-039BE5?style=for-the-badge" alt="Code Blocks" />
-<img src="https://img.shields.io/badge/Tool-Anaconda-2E7D32?style=for-the-badge&logo=anaconda&logoColor=white" alt="Anaconda" />
+<img src="https://img.shields.io/badge/PuTTY-455A64?style=for-the-badge" alt="PuTTY" />
+<img src="https://img.shields.io/badge/MATLAB-1E88E5?style=for-the-badge" alt="MATLAB" />
+<img src="https://img.shields.io/badge/Code%20Blocks-039BE5?style=for-the-badge" alt="Code Blocks" />
+<img src="https://img.shields.io/badge/Anaconda-2E7D32?style=for-the-badge" alt="Anaconda" />
 <img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-<img src="https://img.shields.io/badge/Tool-SQL%20Developer-1B5E20?style=for-the-badge&logo=oracle&logoColor=white" alt="SQL Developer" />
-<img src="https://img.shields.io/badge/Tool-emu8086-7CB342?style=for-the-badge" alt="emu8086" />
-<img src="https://img.shields.io/badge/Tool-Keil_uVision-37474F?style=for-the-badge" alt="Keil uVision" />
+<img src="https://img.shields.io/badge/SQL%20Developer-1B5E20?style=for-the-badge" alt="SQL Developer" />
+<img src="https://img.shields.io/badge/emu8086-7CB342?style=for-the-badge" alt="emu8086" />
+<img src="https://img.shields.io/badge/Keil%20uVision-37474F?style=for-the-badge" alt="Keil uVision" />
 <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
 <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
-<img src="https://img.shields.io/badge/Tool-Linux%20CLI-2C001E?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Linux CLI" />
+<img src="https://img.shields.io/badge/Linux%20CLI-2C001E?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Linux CLI" />
 
 <br/><br/>
 
 <h3><code>ashrithaa@github:~$ neofetch</code></h3>
-<img src="https://img.shields.io/badge/DELL-Inspiron_5430-00529c?style=for-the-badge&logo=dell&logoColor=white" alt="DELL Inspiron 5430" />
-<img src="https://img.shields.io/badge/Intel-Core_i7-0072CE?style=for-the-badge&logo=intel&logoColor=white" alt="Intel i7" />
+<img src="https://img.shields.io/badge/DELL-00529c?style=for-the-badge" alt="DELL Inspiron 5430" />
+<img src="https://img.shields.io/badge/Intel%20i7-0072CE?style=for-the-badge" alt="Intel i7" />
 
 <br/><br/>
 
