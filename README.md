@@ -14,13 +14,7 @@
 <table>
 <tr>
 <td width="50%" valign="top"><img src="./ashrithaa-ascii.svg" width="100%" alt="Terminal-style placeholder ASCII portrait" /></td>
-<td width="50%" valign="middle">
-<pre>
-USER       Ashrithaa J S
-COURSE     M.Sc. Software Systems
-COLLEGE    PSG College of Technology
-</pre>
-</td>
+<td width="50%" valign="middle"><img src="./ashrithaa-details.svg" width="100%" alt="Profile details: Ashrithaa J S, M.Sc. Software Systems, PSG College of Technology" /></td>
 </tr>
 </table>
 
