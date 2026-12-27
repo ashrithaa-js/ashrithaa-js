@@ -30,10 +30,9 @@ COLLEGE    PSG College of Technology
 <a href="https://ashrithaajs.vercel.app"><img src="./badges/portfolio.svg" alt="Portfolio" /></a>
 <a href="https://github.com/ashrithaa-js"><img src="./badges/github.svg" alt="GitHub" /></a>
 
-<h3><code>ashrithaa@github:~$ cat toolbox.txt</code></h3>
-
 <br/><br/>
 
+<h3><code>ashrithaa@github:~$ cat toolbox.txt</code></h3>
 <p><strong>Languages</strong></p>
 <img src="https://img.shields.io/badge/C-1E88E5?style=for-the-badge" alt="C" />
 <img src="https://img.shields.io/badge/MATLAB-F9A825?style=for-the-badge" alt="MATLAB" />
