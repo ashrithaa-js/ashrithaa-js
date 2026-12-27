@@ -6,7 +6,7 @@
 </h1>
 
 <h3><code>ashrithaa@github:~$ ./contributions.sh</code></h3>
-<img src="./contrib-heatmap.svg" width="860" alt="GitHub contribution activity" />
+<img src="./contrib-heatmap-clean.svg" width="860" alt="GitHub contribution activity" />
 
 <br/><br/>
 
