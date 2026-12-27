@@ -25,7 +25,7 @@
 <br/><br/>
 
 <h3><code>ashrithaa@github:~$ cat toolbox.txt</code></h3>
-<p><strong>Languages</strong></p>
+<strong>Languages</strong><br/>
 <img src="https://img.shields.io/badge/C-1E88E5?style=for-the-badge" alt="C" />
 <img src="https://img.shields.io/badge/MATLAB-F9A825?style=for-the-badge" alt="MATLAB" />
 <img src="https://img.shields.io/badge/C%2B%2B-1565C0?style=for-the-badge" alt="C++" />
@@ -35,7 +35,7 @@
 <img src="https://img.shields.io/badge/Linux-4EAA25?style=for-the-badge" alt="Linux" />
 <img src="https://img.shields.io/badge/Java-FF0000?style=for-the-badge" alt="Java" />
 <br/><br/>
-<p><strong>Web & Databases</strong></p>
+<strong>Web & Databases</strong><br/>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
@@ -49,7 +49,7 @@
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
 <br/><br/>
-<p><strong>Tools & Platforms</strong></p>
+<strong>Tools & Platforms</strong><br/>
 <img src="https://img.shields.io/badge/PuTTY-455A64?style=for-the-badge" alt="PuTTY" />
 <img src="https://img.shields.io/badge/MATLAB-1E88E5?style=for-the-badge" alt="MATLAB" />
 <img src="https://img.shields.io/badge/Code%20Blocks-039BE5?style=for-the-badge" alt="Code Blocks" />
