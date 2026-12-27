@@ -27,7 +27,6 @@
 <br/><br/>
 
 <h3><code>ashrithaa@github:~$ cat toolbox.txt</code></h3>
-<br/>
 <p><strong>Languages</strong></p>
 <img src="https://img.shields.io/badge/C-1E88E5?style=for-the-badge" alt="C" />
 <img src="https://img.shields.io/badge/MATLAB-F9A825?style=for-the-badge" alt="MATLAB" />
