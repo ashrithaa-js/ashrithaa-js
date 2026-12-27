@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="554.4" viewBox="0 0 1000 554.4">
+<style>
+text{fill:#c9d1d9;font-family:"DejaVu Sans Mono",Consolas,monospace;font-size:28px}
+.reveal{opacity:0;animation:lineIn .16s ease-out forwards}
+@keyframes lineIn{to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;animation:none}}
+</style>
+<text class="reveal" style="animation-delay:.95s" x="95" y="240">USER       Ashrithaa J S</text>
+<text class="reveal" style="animation-delay:1.20s" x="95" y="277">COURSE     M.Sc. Software Systems</text>
+<text class="reveal" style="animation-delay:1.45s" x="95" y="314">COLLEGE    PSG College of Technology</text>
+</svg>
