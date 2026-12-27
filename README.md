@@ -68,7 +68,7 @@ COLLEGE    PSG College of Technology
 <img src="https://img.shields.io/static/v1?label=TOOL&message=Keil%20uVision&color=37474F&style=for-the-badge" alt="Keil uVision" />
 <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
 <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
-<img src="https://img.shields.io/static/v1?label=TOOL&message=Linux%20CLI&color=2C001E&style=for-the-badge" alt="Linux CLI" />
+<img src="https://img.shields.io/badge/Linux%20CLI-2C001E?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Linux CLI" />
 
 <br/><br/>
 
