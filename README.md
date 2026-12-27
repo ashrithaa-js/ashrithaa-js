@@ -1,3 +1,5 @@
+<div align="center">
+
 <h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=22&duration=2500&pause=1200&color=00D721&center=true&vCenter=true&width=1200&height=40&lines=Hey+There!+I+am+Ashrithaa+J+S+👋;M.Sc.+Software+Systems+%40PSG+College+of+Technology+🎓;BS+Data+Science+%40IIT+Madras+📚;Exploring+Web+Development+%26+Cloud+Computing+☁️" />
   <br/>
@@ -55,7 +57,7 @@ COLLEGE    PSG College of Technology
 <img src="https://img.shields.io/badge/Handlebars.js-f0772b?style=for-the-badge&logo=handlebarsdotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-<p></p>
+
 <p><strong>Tools & Platforms</strong></p>
 <img src="https://img.shields.io/badge/PuTTY-455A64?style=for-the-badge" alt="PuTTY" />
 <img src="https://img.shields.io/badge/MATLAB-1E88E5?style=for-the-badge" alt="MATLAB" />
