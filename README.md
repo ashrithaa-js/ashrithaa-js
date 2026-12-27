@@ -20,7 +20,7 @@
 
 <h3><code>ashrithaa@github:~$ ./links.sh</code></h3>
 <a href="https://ashrithaajs.vercel.app/"><img src="./badges/portfolio.svg" alt="Portfolio" /></a>
-<a href="https://github.com/ashrithaa-js"><img src="./badges/github.svg" alt="GH" /></a>
+<a href="https://github.com/ashrithaa-js"><img src="./badges/github.svg" alt="GitHub" /></a>
 
 <br/><br/>
 
