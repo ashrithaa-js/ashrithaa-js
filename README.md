@@ -1,5 +1,3 @@
-<img width="1098" height="422" alt="image" src="https://github.com/user-attachments/assets/8940549e-426e-4bc1-948c-e9c151567b94" /><div align="center">
-
 <h1 align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=22&duration=2500&pause=1200&color=00D721&center=true&vCenter=true&width=1200&height=40&lines=Hey+There!+I+am+Ashrithaa+J+S+👋;M.Sc.+Software+Systems+%40PSG+College+of+Technology+🎓;BS+Data+Science+%40IIT+Madras+📚;Exploring+Web+Development+%26+Cloud+Computing+☁️" />
   <br/>
